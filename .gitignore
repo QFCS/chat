@@ -1,0 +1,6 @@
+build/
+bin/
+.vscode/
+.github/
+test/
+config/config.json
